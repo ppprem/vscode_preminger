@@ -1,4 +1,30 @@
 @media (max-width: 720px) {
+  .wine-bottle-img {
+    max-width: 80px !important;
+    width: 80px !important;
+    transform: scale(1) !important;
+    margin: 0 auto !important;
+    height: auto !important;
+  }
+}
+@media (max-width: 720px) {
+  .wine-card {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 18px !important;
+  }
+  .wine-card-media {
+    order: 2;
+    width: 100%;
+    justify-content: center;
+    display: flex;
+  }
+  .wine-card-body {
+    order: 1;
+    width: 100%;
+  }
+}
+@media (max-width: 720px) {
   .shop-card > div[style*="display: flex"] {
     flex-direction: column !important;
     align-items: stretch !important;
