@@ -616,6 +616,11 @@ h1, h2, h3, h4, .hero h1, .section-heading h2, .visit h2, .hero-card h2, .legal-
     transform: scale(1.6);
   }
 
+  /* Cabernet Sauvignon Flasche größer skalieren */
+  .wine-card.shop-card-rot .wine-bottle-img {
+    transform: scale(1.75);
+  }
+
 
 
 .wine-card .wine-number {
