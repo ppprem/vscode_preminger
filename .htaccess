@@ -13,7 +13,7 @@ RewriteCond %{REQUEST_URI} !^/danke\.html$
 RewriteCond %{REQUEST_URI} !^/Weinmomente\.html$
 RewriteCond %{REQUEST_URI} !^/shop\.live\.after-rollback\.html$
 RewriteCond %{REQUEST_URI} !\.(css|js|png|jpe?g|webp|ico|svg|woff2?)$
-RewriteRule ^.*$ /index.html [L,R=301]
+RewriteRule ^.*$ /index.html [L]
 
 
 
