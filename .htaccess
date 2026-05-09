@@ -9,6 +9,7 @@ RewriteCond %{REQUEST_URI} !^/picture_library/
 RewriteCond %{REQUEST_URI} !^/shop\.html$
 RewriteCond %{REQUEST_URI} !^/impressum\.html$
 RewriteCond %{REQUEST_URI} !^/newsletter\.html$
+RewriteCond %{REQUEST_URI} !^/newsletter\.php$
 RewriteCond %{REQUEST_URI} !^/danke\.html$
 RewriteCond %{REQUEST_URI} !^/Weinmomente\.html$
 RewriteCond %{REQUEST_URI} !^/shop\.live\.after-rollback\.html$
