@@ -62,7 +62,7 @@
     <div style="background:#fff; border-radius:18px; box-shadow:0 8px 32px rgba(0,0,0,0.18); padding:2.5rem 2rem; max-width:350px; text-align:center; position:relative; font-family:inherit;">
       <button id="newsletter-popup-close" aria-label="Schließen" style="position:absolute;top:12px;right:16px;background:none;border:none;font-size:1.5rem;line-height:1;color:#888;cursor:pointer;">&times;</button>
       <div style="font-size:1.2rem; font-weight:600; margin-bottom:0.5rem; color:#7c5c3e;">Newsletter Anmeldung</div>
-      <div style="font-size:1.7rem; font-weight:700; color:#b98c5c; margin-bottom:0.7rem;">-10% Rabatt beim nächsten Einkauf!</div>
+      <div style="font-size:1.7rem; font-weight:700; color:#b98c5c; margin-bottom:0.7rem;">-15% Rabatt beim Ihrem nächsten Einkauf!</div>
       <button id="newsletter-popup-open-form" style="background:#b98c5c;color:#fff;border:none;border-radius:8px;padding:0.7em 1.5em;font-size:1.1rem;font-family:inherit;cursor:pointer;box-shadow:0 2px 8px rgba(185,140,92,0.08);">Jetzt anmelden</button>
     </div>
   </div>
@@ -95,10 +95,10 @@
         <div style="font-size:1.2rem; font-weight:600; margin-bottom:1.2rem; color:#7c5c3e;">Newsletter Anmeldung</div>
         <div style="font-size:1.1rem; color:#444; line-height:1.5; margin-bottom:1.2rem; white-space:pre-line;">
 Sie haben sich erfolgreich zum Newsletter angemeldet.
-<br><br><strong>Ihr Rabattcode: "WEIN10"</strong><br><br>
+<br><br><strong>Ihr Rabattcode: "WEIN15"</strong><br><br>
 Bestellen Sie in unserem Shop-Warenkorb die Produkte Ihrer Wahl.
-<br>Fügen Sie im Shopify-Checkout den Rabattcode <strong>"WEIN10"</strong> hinzu.
-<br>Sie sparen einmalig 10 %!
+<br>Fügen Sie im Shopify-Checkout den Rabattcode <strong>"WEIN15"</strong> hinzu.
+<br>Sie sparen einmalig 15%!
         </div>
       </div>
     </div>
@@ -210,7 +210,7 @@ Bestellen Sie in unserem Shop-Warenkorb die Produkte Ihrer Wahl.
             if (data && data.already) {
               content.innerHTML = '<span style="color:#b98c5c;font-weight:700;">Sie sind bereits angemeldet.</span>';
             } else {
-              content.innerHTML = 'Sie haben sich erfolgreich zum Newsletter angemeldet.<br><br><strong>Ihr Rabattcode: "WEIN10"</strong><br><br>Bestellen Sie in unserem Shop-Warenkorb die Produkte Ihrer Wahl.<br>Fügen Sie im Shopify-Checkout den Rabattcode <strong>"WEIN10"</strong> hinzu.<br>Sie sparen einmalig 10 %!';
+              content.innerHTML = 'Sie haben sich erfolgreich zum Newsletter angemeldet.<br><br><strong>Ihr Rabattcode: "WEIN15"</strong><br><br>Bestellen Sie in unserem Shop-Warenkorb die Produkte Ihrer Wahl.<br>Fügen Sie im Shopify-Checkout den Rabattcode <strong>"WEIN15"</strong> hinzu.<br>Sie sparen einmalig 15 %!';
               window.localStorage.setItem('newsletter_registered', '1');
             }
             popupBox.appendChild(content);
