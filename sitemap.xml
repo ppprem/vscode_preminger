@@ -8,23 +8,28 @@
 
 
 <url>
-  <loc>https://weingutkafka.com/index.html</loc>
-  <lastmod>2026-05-05T22:54:59+00:00</lastmod>
+  <loc>https://weingutkafka.com/</loc>
+  <lastmod>2026-05-11T17:27:48+00:00</lastmod>
   <priority>1.00</priority>
 </url>
 <url>
+  <loc>https://weingutkafka.com/index.html</loc>
+  <lastmod>2026-05-11T17:27:48+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
   <loc>https://weingutkafka.com/Weinmomente.html</loc>
-  <lastmod>2026-05-04T15:08:49+00:00</lastmod>
+  <lastmod>2026-05-11T17:27:46+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://weingutkafka.com/shop.html</loc>
-  <lastmod>2026-05-04T15:08:49+00:00</lastmod>
+  <lastmod>2026-05-11T17:27:47+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://weingutkafka.com/impressum.html</loc>
-  <lastmod>2026-05-04T15:08:49+00:00</lastmod>
+  <lastmod>2026-05-11T17:27:49+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 
