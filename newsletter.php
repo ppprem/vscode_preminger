@@ -53,10 +53,36 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $stmt->bindValue(':nachname', $nachname, SQLITE3_TEXT);
             $stmt->execute();
 
+            // Bestätigungs-E-Mail versenden
+            $betreff = 'Ihre Newsletter-Anmeldung bei Weingut Kafka';
+            $from = 'info@weingutkafka.com'; // Absenderadresse ggf. anpassen
+            $headers = "From: Weingut Kafka <{$from}>\r\n";
+            $headers .= "Reply-To: {$from}\r\n";
+            $headers .= "MIME-Version: 1.0\r\n";
+            $headers .= "Content-Type: text/html; charset=UTF-8\r\n";
+
+            $mailtext = "<html><body style='font-family:sans-serif;'>"
+                . "<h2>Willkommen beim Weingut Kafka Newsletter!</h2>"
+                . "<p>Hallo " . htmlspecialchars($vorname) . " " . htmlspecialchars($nachname) . ",</p>"
+                . "<p>Sie haben sich erfolgreich für unseren Newsletter angemeldet.</p>"
+                . "<p><strong>Ihr Rabattcode: <span style='color:#b98c5c;'>WEIN15</span></strong></p>"
+                . "<p>Bestellen Sie in unserem Shop-Warenkorb die Produkte Ihrer Wahl.<br>"
+                . "Fügen Sie im Shopify-Checkout den Rabattcode <strong>WEIN15</strong> hinzu und Sie sparen einmalig 15%!</p>"
+                . "<hr style='margin:2em 0;'>"
+                . "<p>Herzliche Grüße<br>Weingut Kafka</p>"
+                . "</body></html>";
+
+            // Versand versuchen
+            $mailSent = mail($email, $betreff, $mailtext, $headers);
+            // Optional: Fehler loggen (aber Anmeldung trotzdem als erfolgreich behandeln)
+            if (!$mailSent) {
+                error_log('Newsletter-Bestätigung konnte nicht an ' . $email . ' gesendet werden.');
+            }
+
             // Erfolgsmeldung (AJAX oder klassisch)
             if (!empty($_SERVER['HTTP_X_REQUESTED_WITH'])) {
                 header('Content-Type: application/json');
-                echo json_encode(['success' => true]);
+                echo json_encode(['success' => true, 'mail' => $mailSent]);
             } else {
                 echo '<p>Danke für Ihre Anmeldung!</p>';
             }
